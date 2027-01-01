@@ -60,3 +60,4 @@
 | RRA3020 | [REMIX RR Акрил 2К RAL3020 ROT/Красный 0,9л](https://mskbody.ru/catalog/rra3020-261bb3/) | REMIX | 963.00 | 35 | — | 0,9л / RAL 3020 | — |
 | RRA5002 | [REMIX RR Акрил 2К RAL5002 ULTRAMARINBLAU/Синий 0,9л](https://mskbody.ru/catalog/rra5002-6f0698/) | REMIX | 1457.00 | 30 | — | 0,9л / RAL 5002 | — |
 | RRA9005 | [REMIX RR Акрил 2К RAL9005 TIEFSCHWARZ/Черный 0,9л](https://mskbody.ru/catalog/rra9005-ac82a3/) | REMIX | 1409.00 | 36 | — | 0,9л / RAL 9005 | — |
+| `135287` | [Колер для BODY 955 на 1 бутылку](https://mskbody.ru/catalog/kraski/koler-dlya-body-955-na-1-butylku/) | HB BODY | Краски | 790.00 ₽ | да |
