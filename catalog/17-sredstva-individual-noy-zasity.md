@@ -1,0 +1,18 @@
+# Средства индивидуальной защиты
+
+Сайт: [mskbody.ru](https://mskbody.ru/). Срез цен и остатков: 2026-12-31.
+
+| Артикул | Название и ссылка | Бренд | Цена, ₽ (2026-12-31) | Остаток, шт. | Фото | Фасовка / цвет | Характеристики |
+|---|---|---|---|---|---|---|---|
+| 6152 | [REMIX Респиратор с клапаном выдоха](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/remix-respirator/) | REMIX | 145.13 | 100 | [фото](https://mskbody.ru/upload/iblock/f4d/f4dd334b34fade0606acf7951e6f43a5.png) | — | Страна производства: Тайвань |
+| 6172 | [REMIX Респиратор с угольным фильтром и клапаном выдоха](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/remix-respirator-s-ugolnym-filtrom/) | REMIX | 0.00 | 1 | [фото](https://mskbody.ru/upload/iblock/ad1/ad17d483da3a3bbeca3d48d18a33d21c.png) | — | Страна производства: Тайвань |
+| 139744 | [REMIX Professional Excluzive Line Перчатки нитриловые, синие](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/remix-professional-excluzive-line-perchatki-nitrilovye-sinie/) | REMIX | 302.00 | 0 | [фото](https://mskbody.ru/upload/iblock/66f/66fc84c60204c46dd026033d669ae68e.jpg) | синие | Страна производства: Тайвань |
+| RM-SAF4 (L) | [REMIX Комбинезон защитный (SMS спинка), размер L](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/remix-kombinezon-zashchitnyy-sms-spinka-0/) | REMIX | — | 0 | [фото](https://mskbody.ru/upload/iblock/c5a/6x136kiw1p64em40a5pim0djxuoz9e9h/d3e773a2ab1b5beee0f8adecc6a99975.jpg) | — | Страна производства: Тайвань |
+| 348339 | [REMIX Костюм малярный многоразовый](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/remix-kostyum-malyarnyy-mnogorazovyy-seryy/) | REMIX | 949.00 | 0 | — | — | — |
+| RM-SAF5 (M) grey | [REMIX Комбинезон малярный многоразовый серый, размер](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/remix-kombinezon-malyarnyy-mnogorazovyy-seryy-razmer/) | REMIX | 711.00 | 0 | [фото](https://mskbody.ru/upload/iblock/03f/pj85la2gfyc5m4w8waczeg5y3wq2snrq/Bez-nazvaniya.jpg) | серый | — |
+| RM-GL-NIT-B-M | [НИТРИЛОВЫЕ ПЕРЧАТКИ NEW REMIX перчатки нитриловые](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/nitrilovye-perchatki-new-remix-perchatki-nitrilovye/) | REMIX | 0.00 | 1 | [фото](https://mskbody.ru/upload/iblock/2fc/6u1v0aokj1fvvspbbaxjnh0dx7acgyox/1000x1000_rm_gl_nit_b_m.jpg) | — | — |
+| RM-GL-NIT-B-L | [НИТРИЛОВЫЕ ПЕРЧАТКИ NEW REMIX перчатки нитриловые](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/nitrilovye-perchatki-new-remix-perchatki-nitrilovye-665049410/) | REMIX | 0.00 | 0 | — | — | — |
+| RM-GL-NIT-B-XL | [НИТРИЛОВЫЕ ПЕРЧАТКИ NEW REMIX перчатки нитриловые](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/nitrilovye-perchatki-new-remix-perchatki-nitrilovye-987800864/) | REMIX | 0.00 | 0 | — | — | — |
+| RM-GL-VYN-B-M | [НИТРОВИНИЛОВЫЕ ПЕРЧАТКИ REMIX перчатки нитровиниловые](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/nitrovinilovye-perchatki-remix-perchatki-nitrovinilovye/) | REMIX | 0.00 | 1 | [фото](https://mskbody.ru/upload/iblock/516/1niei42o2dekz1h52y3phb2pm7i3cz01/rm_gl_vyn_b_1.jpg) | — | — |
+| RM-GL-VYN-B-L | [НИТРОВИНИЛОВЫЕ ПЕРЧАТКИ REMIX перчатки нитровиниловые](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/nitrovinilovye-perchatki-remix-perchatki-nitrovinilovye-277399781/) | REMIX | 364.00 | 100 | — | — | — |
+| RM-GL-VYN-B-XL | [НИТРОВИНИЛОВЫЕ ПЕРЧАТКИ REMIX перчатки нитровиниловые](https://mskbody.ru/catalog/sredstva-individualnoy-zashchity/nitrovinilovye-perchatki-remix-perchatki-nitrovinilovye-143375064/) | REMIX | 409.00 | 45 | — | — | — |

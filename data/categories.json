@@ -1,0 +1,209 @@
+[
+  {
+    "section_id": 2741,
+    "parent_id": "",
+    "name": "Лаки",
+    "code": "laki",
+    "active": "Y",
+    "products_direct": 23,
+    "url": ""
+  },
+  {
+    "section_id": 2774,
+    "parent_id": "",
+    "name": "Грунты",
+    "code": "grunty",
+    "active": "Y",
+    "products_direct": 55,
+    "url": ""
+  },
+  {
+    "section_id": 2775,
+    "parent_id": "",
+    "name": "Шпатлевки",
+    "code": "shpatlevki",
+    "active": "Y",
+    "products_direct": 37,
+    "url": ""
+  },
+  {
+    "section_id": 2776,
+    "parent_id": "",
+    "name": "Антигравий",
+    "code": "antigraviy",
+    "active": "Y",
+    "products_direct": 16,
+    "url": ""
+  },
+  {
+    "section_id": 2796,
+    "parent_id": "",
+    "name": "Герметики",
+    "code": "germetiki",
+    "active": "Y",
+    "products_direct": 18,
+    "url": ""
+  },
+  {
+    "section_id": 2797,
+    "parent_id": "",
+    "name": "Сопутствующие материалы",
+    "code": "dobavka",
+    "active": "Y",
+    "products_direct": 114,
+    "url": ""
+  },
+  {
+    "section_id": 2798,
+    "parent_id": "",
+    "name": "Подбор автоэмалей",
+    "code": "podbor-avtoemaley",
+    "active": "N",
+    "products_direct": 1,
+    "url": ""
+  },
+  {
+    "section_id": 2960,
+    "parent_id": "",
+    "name": "Средства маскировки",
+    "code": "sredstva-maskirovki",
+    "active": "Y",
+    "products_direct": 32,
+    "url": ""
+  },
+  {
+    "section_id": 2961,
+    "parent_id": "",
+    "name": "Инструмент",
+    "code": "instrument",
+    "active": "Y",
+    "products_direct": 43,
+    "url": ""
+  },
+  {
+    "section_id": 2962,
+    "parent_id": "",
+    "name": "Растворители",
+    "code": "rastvoriteli",
+    "active": "Y",
+    "products_direct": 22,
+    "url": ""
+  },
+  {
+    "section_id": 2963,
+    "parent_id": "",
+    "name": "Краски",
+    "code": "kraski",
+    "active": "Y",
+    "products_direct": 56,
+    "url": ""
+  },
+  {
+    "section_id": 2967,
+    "parent_id": "",
+    "name": "Средства индивидуальной защиты",
+    "code": "sredstva-individualnoy-zashchity",
+    "active": "Y",
+    "products_direct": 12,
+    "url": ""
+  },
+  {
+    "section_id": 13663,
+    "parent_id": "",
+    "name": "Аэрозоли",
+    "code": "aerozoli",
+    "active": "Y",
+    "products_direct": 98,
+    "url": ""
+  },
+  {
+    "section_id": 13664,
+    "parent_id": "",
+    "name": "Отвердители",
+    "code": "otverditeli",
+    "active": "Y",
+    "products_direct": 30,
+    "url": ""
+  },
+  {
+    "section_id": 13665,
+    "parent_id": "",
+    "name": "Антикоры",
+    "code": "antikory",
+    "active": "Y",
+    "products_direct": 10,
+    "url": ""
+  },
+  {
+    "section_id": 14299,
+    "parent_id": "",
+    "name": "!!! Пейнт эксперт",
+    "code": "-peynt-ekspert",
+    "active": "N",
+    "products_direct": 0,
+    "url": ""
+  },
+  {
+    "section_id": 16903,
+    "parent_id": "",
+    "name": "Абразивы",
+    "code": "abrazivy1",
+    "active": "Y",
+    "products_direct": 224,
+    "url": ""
+  },
+  {
+    "section_id": 16904,
+    "parent_id": "",
+    "name": "Расходные материалы",
+    "code": "raskhodnye-materialy1",
+    "active": "Y",
+    "products_direct": 17,
+    "url": ""
+  },
+  {
+    "section_id": 16905,
+    "parent_id": "",
+    "name": "Отвердители и разбавители",
+    "code": "otverditeli-i-razbaviteli",
+    "active": "Y",
+    "products_direct": 2,
+    "url": ""
+  },
+  {
+    "section_id": 18304,
+    "parent_id": "",
+    "name": "Новинки",
+    "code": "novinki",
+    "active": "Y",
+    "products_direct": 0,
+    "url": ""
+  },
+  {
+    "section_id": 18306,
+    "parent_id": "",
+    "name": "Прочие товары",
+    "code": "prochie-tovary",
+    "active": "Y",
+    "products_direct": 14,
+    "url": ""
+  },
+  {
+    "section_id": 14302,
+    "parent_id": "14299",
+    "name": "Полировальные пасты и круги",
+    "code": "polirovalnye-pasty-i-krugi",
+    "active": "Y",
+    "products_direct": 0,
+    "url": ""
+  },
+  {
+    "section_id": 14313,
+    "parent_id": "14299",
+    "name": "Емкости для смешивания",
+    "code": "emkosti-dlya-smeshivaniya",
+    "active": "Y",
+    "products_direct": 2,
+    "url": ""
+  }
+]
